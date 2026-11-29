@@ -1,0 +1,4 @@
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.5rem 1.5rem}
+.facts dt{color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.skills li{border:1px solid var(--accent);border-radius:99px;padding:.3rem 1rem}
