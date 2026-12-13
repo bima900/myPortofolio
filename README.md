@@ -1,3 +1,3 @@
-# Atlas Para Realm
+# Atlas of Realms
 
 ## Bima Tata Pradita
