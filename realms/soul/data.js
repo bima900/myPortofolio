@@ -12,5 +12,6 @@ export default {
   contacts: [
     { label: 'Email', url: 'mailto:bimatatap@gmail.com' },
     { label: 'LinkedIn', url: 'www.linkedin.com/in/bima-tata-pradita-105964378' },
+    { label: 'Instagram', url: 'www.instagram.com/je_m.appelle_bima' },
   ],
 };
